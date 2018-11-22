@@ -1,0 +1,4 @@
+Welcome to the eqnx wiki!
+I updated the master branch from gregsidelinger/eqnx.  I have not tested it yet.  I got it to compile with a recent kernel.  In the code there are tests for which version of kernel is being used.  For my changes to be applied, you must use the version that I had or a newer one.  It might work on earlier versions.   To get it to compile I had to use some GCC options which would ignore some errors.   I never found out why I was getting them the code seemed OK. This was in a structure that had many pointers to functions.  I was leaning towards a gcc bug.  So beware.  The symbol map should be checked to see if those lines causing errors appear in the final object.
+Then I noticed that there was a newer branch.  However when I cloned the repository it never appeared in it.  Or if I got a url to clone it that particular branch name did not appear in it.  So if anyone has any answers to the above please email me or post it here.
+ 
